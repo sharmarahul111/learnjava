@@ -1,4 +1,4 @@
-public class Loop {
+public class LoopTypes {
 	public static void main(String[] args){
 		// for loop
 		// for(int i=0;i<10;i++){
