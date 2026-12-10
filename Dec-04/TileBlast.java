@@ -5,6 +5,10 @@ public class TileBlast {
 		Scanner sc = new Scanner(System.in);
 		int[][] tiles = new int[5][3];
 		int[] choices = new int[5];
+		// set choices to -1 initially
+		for (int i = 0; i < choices.length; i++) {
+			choices[i] = -1;
+		}
 		for (int i = 0; i < tiles.length; i++) {
 			for (int j = 0; j < tiles[i].length; j++) {
 				tiles[i][j] = 1;
